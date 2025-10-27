@@ -26,6 +26,6 @@ inventory_system.py:48:0: C0116: Missing function or method docstring (missing-f
 inventory_system.py:59:4: W0123: Use of eval (eval-used)
 inventory_system.py:2:0: W0611: Unused import logging (unused-import)
 
------------------------------------
-Your code has been rated at 4.80/10
+------------------------------------------------------------------
+Your code has been rated at 4.80/10 (previous run: 4.80/10, +0.00)
 
